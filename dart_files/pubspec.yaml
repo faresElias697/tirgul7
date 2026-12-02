@@ -1,0 +1,10 @@
+name: dart_files
+publish_to: 'none'
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
